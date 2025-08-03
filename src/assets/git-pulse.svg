@@ -1,0 +1,56 @@
+<svg
+  width="64"
+  height="64"
+  viewBox="0 0 64 64"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#0F0523" />
+
+  <!-- Pulse wave -->
+  <path
+    d="M8 44c6-16 12-16 18 0s12 16 18 0"
+    stroke="#9B5DE5"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.3"
+  />
+
+  <!-- Grid squares -->
+  <!-- Row 1 -->
+  <rect x="8"  y="8"  width="8" height="8" rx="2" ry="2" fill="#3f2a56" />
+  <rect x="18" y="8"  width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="28" y="8"  width="8" height="8" rx="2" ry="2" fill="#9b5de5" />
+  <rect x="38" y="8"  width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="48" y="8"  width="8" height="8" rx="2" ry="2" fill="#3f2a56" />
+
+  <!-- Row 2 -->
+  <rect x="8"  y="18" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="18" y="18" width="8" height="8" rx="2" ry="2" fill="#b78fff" />
+  <rect x="28" y="18" width="8" height="8" rx="2" ry="2" fill="#d7bfff" />
+  <rect x="38" y="18" width="8" height="8" rx="2" ry="2" fill="#b78fff" />
+  <rect x="48" y="18" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+
+  <!-- Row 3 -->
+  <rect x="8"  y="28" width="8" height="8" rx="2" ry="2" fill="#9b5de5" />
+  <rect x="18" y="28" width="8" height="8" rx="2" ry="2" fill="#d7bfff" />
+  <rect x="28" y="28" width="8" height="8" rx="2" ry="2" fill="#f3e9ff" />
+  <rect x="38" y="28" width="8" height="8" rx="2" ry="2" fill="#d7bfff" />
+  <rect x="48" y="28" width="8" height="8" rx="2" ry="2" fill="#9b5de5" />
+
+  <!-- Row 4 -->
+  <rect x="8"  y="38" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="18" y="38" width="8" height="8" rx="2" ry="2" fill="#b78fff" />
+  <rect x="28" y="38" width="8" height="8" rx="2" ry="2" fill="#d7bfff" />
+  <rect x="38" y="38" width="8" height="8" rx="2" ry="2" fill="#b78fff" />
+  <rect x="48" y="38" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+
+  <!-- Row 5 -->
+  <rect x="8"  y="48" width="8" height="8" rx="2" ry="2" fill="#3f2a56" />
+  <rect x="18" y="48" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="28" y="48" width="8" height="8" rx="2" ry="2" fill="#9b5de5" />
+  <rect x="38" y="48" width="8" height="8" rx="2" ry="2" fill="#6f4ba3" />
+  <rect x="48" y="48" width="8" height="8" rx="2" ry="2" fill="#3f2a56" />
+</svg>
